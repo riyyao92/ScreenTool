@@ -17,7 +17,7 @@
 ### 方式二：从源码运行与打包（适合开发者）
 1. 克隆或下载本项目源码：
    ```bash
-   git clone https://github.com
+   git clone https://github.com/riyyao92/ScreenTool
    cd ScreenTool
    ```
 2. 安装依赖库：
